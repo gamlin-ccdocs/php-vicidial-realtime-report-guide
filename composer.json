@@ -1,0 +1,32 @@
+{
+    "name": "vicistack/vicidial-realtime-report-guide",
+    "description": "VICIdial Realtime Report Guide",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "vicidial",
+        "realtime",
+        "report",
+        "guide"
+    ],
+    "homepage": "https://vicistack.com/blog/vicidial-realtime-report-guide/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\VicidialRealtimeReportGuide\\": "src/"
+        }
+    }
+}
